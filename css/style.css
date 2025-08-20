@@ -1,6 +1,54 @@
+/*comments in css*/
+
+#product {
+   border: 1px solid red;
+}
+
+.product{
+    border: 1px solid green;
+}
+
+a[target] {
+    color: orange;
+}
+
+a[href*="google"] {
+    text-decoration: line-through;
+}
+
+a[href^="https"] {
+    font-weight: bold;
+}
+
+a[href^="https"][href$=".com"]{
+    font-size: 50px;
+}
+
 body {
     margin: 10px;
 }
 p {
     color: orange;
+}
+
+#product p {
+    color: green;
+}
+
+/* direct child of element*/
+
+#product > p {
+    color: bisque;
+}
+
+/* sibling*/
+
+#product + p {
+    color: blueviolet;
+}
+
+/* all siblings */
+
+#product ~ p {
+    color: blue;
 }
