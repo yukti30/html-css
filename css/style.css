@@ -52,3 +52,101 @@ p {
 #product ~ p {
     color: blue;
 }
+
+/*pseudo class selectors*/
+
+/* article  :first-child {
+    font-size: 140%;
+    font-style: italic;
+} */
+
+article p:first-of-type {
+    font-size: 140%;
+    font-style: italic;
+}
+
+article p:last-child{
+    font-weight: bold;
+}
+
+ul li:nth-child(odd) {
+    color: pink
+}
+
+a :visited{
+    color: burlywood;
+}
+
+a:hover , a:focus{
+    color: pink;
+}
+
+p::first-letter{
+    font-size: 140%;
+    font-weight: bold;
+}
+
+p::first-line{
+    color: red;
+}
+
+p::selection{
+    color: brown;
+}
+
+p::before{
+    content: "...";
+    display: block;
+}
+
+h1 {
+    color: dodgerblue;
+}
+
+.heading {
+    color: deeppink;
+}
+
+#heading {
+    color: blueviolet;
+}
+
+h1#heading{
+    color: black;
+}
+
+/*inheritance*/
+
+p{
+    color: brown;
+    border: 2px solid black;
+}
+
+strong{
+    color: initial;
+    border: inherit;
+}
+
+/*colors*/
+
+.box {
+    width: 200px;
+    height: 200px;
+    
+    /* background-color: rgba(230 , 205 , 16 , 0.2); */
+    /* background: linear-gradient(to right, dodgerblue, yellow , orange); */
+    /* background: radial-gradient(circle at top left ,white , yellow , orange); */
+    /* border-top: 20px solid black;
+    border: 10px dashed royalblue;
+    border-width: 10px 20px 30px 40px;
+    border-radius: 100%; */
+    background: dodgerblue;
+   
+    box-shadow: 10px 10px 10px grey ;
+    
+} 
+
+.box > h1 {
+    color: white;
+    text-shadow:  3px 3px 5px rgba(0 ,0 , 0 , 0.5);
+}
