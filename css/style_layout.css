@@ -1,0 +1,87 @@
+p{
+    margin:  20px; /*top right bottom left*/
+    /* border: 5px solid black; */
+    padding: 0px;
+}
+
+.box{
+    background-color: orange;
+    height: 100vh;
+    width: 10em;
+    border: 1px gold solid;
+    /* padding: 20px; */
+    box-sizing: border-box;
+    overflow: auto;
+}
+.boxes{
+    border:  3px  solid lightgrey;
+    position: relative ;
+}
+.boxp{
+    width: 5rem;
+    height: 5rem;  
+}
+
+.box-one{
+    background-color: blue;
+    position: fixed;
+    top: 0;
+    right: 0;
+}
+.box-two{
+    background-color: yellow;
+    position: relative;
+    left:5rem ;
+    top: 4rem;
+    z-index: -1;
+}
+.box-three{
+    background-color: violet;
+}
+
+.tweet{
+    border: black solid 2px;
+}
+
+.clearfix::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+.avatar {
+    height: 5rem;
+    width: 5rem;
+    background-color: gold;
+    float: left;
+    margin-right: 0.5rem;
+}
+
+.clear{
+    clear: left;
+}
+
+.container {
+    border: 3px solid blue;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    /* align-content: center; */
+    height: 90vh;
+}
+
+.box{
+    width: 5rem;
+    height: 5rem;
+    background: pink;
+    margin: 1rem;
+    flex-basis: 10rem;
+    /* flex-grow: 1; */
+    flex-shrink: 1;
+}
+
+.b-one{
+    flex-shrink: 0;
+    /* align-self: flex-start; */
+}
